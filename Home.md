@@ -129,6 +129,65 @@ __When we run this command, tcpdump will start capturing DNS (Domain Name System
 __When we run this command, tcpdump will start capturing all incoming network traffic on the specified network interface. The output will display the IP __addresses of the source and destination hosts, along with other information about the packets.
 
 
+##  Use Wireshark (Latest version) to solve the below scenarios:
+
+### 1. You, as a SOC analyst noted that someone tried to send information (PING) to unknown IP address, and you are suspecting some malicious information might transferred in it. Analyze the traffic file.
+
+a. Find the data transferred:
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/d81397e7-7179-4ca4-93f8-19ef9fab35d5)
+
+_To identify the transferred data, From the wireshark interface it is observed that Someone tried to send information (PING) to unknown IP Address. PING command sends ICMP Packet, In Filter section enter ICMP to list only the ICMP Packets._
+
+b. Find the source and destination IP of that log:
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/6e592646-c5ec-4253-8960-d0ec3dc422e5)
+
+_To identify the source and destination address--> navigate towards the bottom left panel and click the internet protocol version 4 dropdown._
+
+c. Find the Data length (Bytes) and verify the checksum status on destination.
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/58faa95f-1d79-4cde-a533-6c4c526813f7)
+
+## 2. Now you have found that some kind of file has been downloaded by insider in unencrypted web traffic. Your task is to:
+
+a. Find the name and type of file:
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/795a2113-d332-48f7-a20d-13dddbea86bf)
+
+The unencrypted web traffic can be identified if we search for any of the HTTP packets. 
+
+b. Export that file from that web traffic, then analyze the file for any secret information:
+
+_To Export the file click on File in Left top corner->Click Export Objects->HTTP._
+_A New Box will open HTTP Object List, There we can preview the image and download it. _
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/8992cb85-6bf1-49ca-9a8d-814f5619cf74)
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/f8e651f2-9a5a-4fb1-bf73-f2c7dc46f161)
+
+
+ c. Find the hostname in which the file is stored:
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/8992cb85-6bf1-49ca-9a8d-814f5619cf74)
+
+
+## 3. Based upon their activities, auditing team has started investigation against them and found that the insider passed some sensitive information via call to someone. The traffic has been captured.
+
+a. Analyze the traffic and find those conversations and extract the sensitive information in it:
+
+To Analyze traffic in call we can use VOIP CALLS Options in Telephony Column and we can search for SIP Protocol in Filter Column as this protocol is used in voice communication.
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/f1440ad2-3ad4-4620-a0cb-38ad02fa8248)
+
+> **2. Click telephony and select VOIP calls:**
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/9a1ec988-1fe7-4938-8b1b-5f4dd50537ae)
+
+> **3. To play the VoIP Call Uncheck the Limit Display Filter, Click Play Stream. **
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/318bb385-ca29-404c-ae1e-10a708ced3d2)
+
 
 
 
