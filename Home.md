@@ -114,6 +114,19 @@ _RARP resolves MAC addresses to IP addresses._
 ![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/ba973022-9599-410c-9e12-b8ca8548323c)
 
 
+## Read about TCPDUMP tool [use manual page]. Answer the questions below:
+ 
+### a. Using tcpdump, get the information about the general incoming network traffic with domain names.
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/b2a8bc12-6c31-400c-8abc-eefca34742fe)
+
+__When we run this command, tcpdump will start capturing DNS (Domain Name System) traffic on the specified network interface.  we can see the IP addresses __of the source and destination hosts along with the DNS queries and responses, which may include domain names.
+
+### b. Using tcpdump, get the information about the general incoming network traffic with ip address on specific interface
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/893b61f6-bb03-487f-8043-eb7e015d5489)
+
+__When we run this command, tcpdump will start capturing all incoming network traffic on the specified network interface. The output will display the IP __addresses of the source and destination hosts, along with other information about the packets.
 
 
 
