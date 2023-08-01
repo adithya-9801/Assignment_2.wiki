@@ -189,6 +189,31 @@ To Analyze traffic in call we can use VOIP CALLS Options in Telephony Column and
 ![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/318bb385-ca29-404c-ae1e-10a708ced3d2)
 
 
+b. Find the call-ID when the status of the call is ringing.
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/f5798943-39a6-45cb-9307-ec0487d89f07)
+
+
+## 4. On further investigation, you have a suspect on some wireless device communications. List out the Bluetooth devices communications from this traffic and find the details about native Bluetooth adapter.
+
+a. Analyze the captured WPA handshake from this traffic and report in detail about it to your administrator.
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/01abd63b-1776-4273-9bab-8d625b1c1791)
+
+b. Geo locate all the endpoint of wireless devices:
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/b5239189-35f7-4578-88d5-512f8dec9cb1)
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/a50cf22e-d9c6-4b09-a754-2874ae558bf3)
+
+
+
+
+c. Analyze the protocol level information transfer between wireless devices:
+
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/ea28d1ff-456f-42af-aaf3-46b455430c89)
+
+
 
 
 
