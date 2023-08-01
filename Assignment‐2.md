@@ -211,7 +211,8 @@ b. Geo locate all the endpoint of wireless devices:
 
 c. Analyze the protocol level information transfer between wireless devices:
 
-![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/ea28d1ff-456f-42af-aaf3-46b455430c89)
+![image](https://github.com/adithya-9801/Assignment_2/assets/103358857/016075d1-94e6-426f-a2f9-4a878ce532d6)
+
 
 
 
